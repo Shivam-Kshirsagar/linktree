@@ -21,7 +21,7 @@ A Linktree-inspired web application built using Next.js, React, JavaScript, and 
 - Styling: CSS, Tailwind CSS
 - Database: MongoDB
 - Backend: Next.js
-- Version Control: Git & GitHub
+- Version Control: Git & GitHub..
 
 ## 📂 Project Structure
 
